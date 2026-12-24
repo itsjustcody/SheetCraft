@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">SheetCraft</string>
+    <string name="studio_tagline">Exact-Scale PDF Page Composer</string>
+    <string name="hero_subtitle">Merge multiple PDFs onto a single sheet, trim wasted whitespace, and resize forms to exact print dimensions.</string>
+    <string name="action_merge_two_pdfs">Merge 2 PDFs onto 1 Sheet</string>
+    <string name="action_merge_two_subtitle">Pick two PDF files, auto-trim margins, and arrange to exact size</string>
+    <string name="action_open_pdf">Edit Single PDF</string>
+    <string name="action_open_pdf_subtitle">Resize forms, crop borders, add text or whiteout patches</string>
+    <string name="action_blank_sheet">New Blank Sheet</string>
+    <string name="action_blank_sheet_subtitle">Start from US Letter, A4, or custom print dimensions</string>
+    <string name="action_try_sample">Try 2-on-1 Sample Forms</string>
+    <string name="action_try_sample_subtitle">Loads two real generated PDF forms so you can test auto-trim, sizing, and export</string>
+    <string name="recent_exports_title">Recent Exported PDFs</string>
+    <string name="recent_exports_empty">Exported PDFs you create will appear here for quick reopening or sharing.</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_undo">Undo last change</string>
+    <string name="cd_redo">Redo change</string>
+    <string name="cd_export_pdf">Export PDF</string>
+    <string name="cd_share_pdf">Share PDF</string>
+    <string name="cd_add_pdf">Add PDF page</string>
+    <string name="cd_add_image">Add image</string>
+    <string name="cd_add_text">Add text annotation</string>
+    <string name="cd_add_whiteout">Add whiteout mask</string>
+    <string name="cd_page_setup">Page setup</string>
+    <string name="cd_toggle_grid">Toggle alignment grid and rulers</string>
+    <string name="cd_delete_item">Delete selected layer</string>
+    <string name="cd_duplicate_item">Duplicate selected layer</string>
+    <string name="cd_auto_trim">Auto-trim whitespace</string>
+    <string name="cd_hero_illustration">Editorial flat-lay of two aligned PDF forms on a drafting grid</string>
+</resources>

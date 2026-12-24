@@ -1,0 +1,6 @@
+{
+  "name": "SheetCraft",
+  "description": "Precision PDF editor and multi-up page composer for merging PDFs onto one page, auto-trimming margins, resizing forms and images to exact dimensions, and adding text or whiteout edits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
